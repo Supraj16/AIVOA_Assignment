@@ -1,0 +1,24 @@
+# AI-First CRM - HCP Module (Log Interaction Screen)
+
+An industry-grade, full-stack Copilot dashboard built for life sciences field representatives. This application features a split-screen design where the frontend CRM form state is fully read-only and dynamically controlled via a backend LangGraph AI Agent executing structured tool calls.
+
+## 🚀 Tech Stack
+- **Frontend:** React, Redux Toolkit, Lucide Icons, Google Inter Font
+- **Backend:** Python, FastAPI, Uvicorn
+- **AI Orchestration:** LangGraph, LangChain Core
+- **LLM Engine:** Groq API (`llama-3.3-70b-versatile`)
+- **Database Architecture:** SQLAlchemy Configuration Model
+
+## 🛠️ Implemented LangGraph Tools
+1. `log_interaction`: Automatically parses unstructured conversational logs into structured CRM fields.
+2. `edit_interaction`: Granularly modifies specific fields within the active state without affecting stable fields.
+3. `suggest_follow_ups`: Generates intelligent compliance-friendly task objectives based on sentiment analysis.
+4. `fetch_hcp_history`: Queries profile historical context for the target medical practitioner.
+5. `verify_compliance`: Scans text logs to ensure no off-label promotional guidelines are breached.
+
+## 📦 Local Installation & Setup
+
+### Backend Setup
+1. Navigate to the backend directory:
+   ```bash
+   cd backend
